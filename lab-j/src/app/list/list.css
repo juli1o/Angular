@@ -1,0 +1,9 @@
+#frame {
+  border: 1px solid black;
+  padding: 15px;
+  margin: 15px;
+}
+
+#frame > div > button {
+  margin-left: 5px;
+}
