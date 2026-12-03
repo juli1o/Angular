@@ -1,0 +1,39 @@
+<form class="person-form">
+  <h2>New Contact</h2>
+
+  <div class="field">
+    <label for="firstName">First Name</label>
+    <input type="text" id="firstName" name="firstName" [(ngModel)]="person.firstName" />
+  </div>
+
+  <div class="field">
+    <label for="lastName">Last Name</label>
+    <input type="text" id="lastName" name="lastName" [(ngModel)]="person.lastName" />
+  </div>
+
+  <div class="field">
+    <label for="age">Age</label>
+    <input type="number" id="age" name="age" min="1" max="110" [(ngModel)]="person.age" />
+  </div>
+
+  <fieldset class="address-group">
+    <legend>Address</legend>
+
+    <div class="field">
+      <label for="city">City</label>
+      <input type="text" id="city" name="city" [(ngModel)]="person.address.city" />
+    </div>
+
+    <div class="field">
+      <label for="street">Street</label>
+      <input type="text" id="street" name="street" [(ngModel)]="person.address.street" />
+    </div>
+
+    <div class="field">
+      <label for="postCode">Postcode</label>
+      <input type="text" id="postCode" name="postCode" [(ngModel)]="person.address.postCode" />
+    </div>
+  </fieldset>
+
+  <button type="button" (click)="save()">Save</button>
+</form>
