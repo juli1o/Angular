@@ -1,0 +1,77 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid #444;
+  padding: 12px 16px;
+}
+
+.task .title {
+  flex: 1;
+  font-size: 1rem;
+}
+
+.task .deadline {
+  margin-right: 16px;
+}
+
+.task .deadline span {
+  background-color: #f39c12;
+  color: #000;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+.task.completed .title {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.new-task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-group:first-child {
+  flex: 1;
+}
+
+.form-group:first-child input {
+  width: 100%;
+}
+
+.form-control {
+  padding: 6px 10px;
+  border: 1px solid #999;
+  font-size: 0.95rem;
+}
+
+.btn {
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.archive-btn {
+  margin-top: 16px;
+}
