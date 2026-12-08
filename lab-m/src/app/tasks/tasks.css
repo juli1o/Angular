@@ -1,0 +1,79 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.new-task {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.new-task mat-form-field:first-child {
+  flex: 1;
+}
+
+.new-task button {
+  margin-top: 8px;
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+mat-card.completed mat-card-title,
+mat-card.completed mat-card-subtitle {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task .deadline span {
+  background-color: #f39c12;
+  color: #000;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+.task.completed .title {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.new-task {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.new-task mat-form-field:first-child {
+  flex: 1;
+}
+
+.new-task button {
+  margin-top: 8px;
+}
+
+.form-group:first-child input {
+  width: 100%;
+}
+
+.form-control {
+  padding: 6px 10px;
+  border: 1px solid #999;
+  font-size: 0.95rem;
+}
+
+.btn {
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.archive-btn {
+  margin-top: 16px;
+}
